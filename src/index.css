@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --color-navy:#0b2545; --font-sans:"IBM Plex Sans",system-ui,sans-serif; --font-serif:"Source Serif 4",Georgia,serif; }
+body { @apply bg-slate-50 text-slate-800 font-sans; }
+.control { @apply rounded-md border border-slate-300 bg-white px-3 py-2 text-sm; }
+.btn { @apply inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-navy hover:bg-slate-100 disabled:opacity-40; }
+:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
